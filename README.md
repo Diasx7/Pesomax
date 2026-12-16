@@ -1,4 +1,4 @@
-# Cowculadora — Sistema de Gestão de Confinamento Bovino
+# Peso Max— Sistema de Gestão de Confinamento Bovino
 
 Sistema web para gerenciar animais em confinamento. Feito com React no frontend e Node.js no backend.
 
