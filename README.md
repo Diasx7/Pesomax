@@ -1,6 +1,8 @@
-# Peso Max— Sistema de Gestão de Confinamento Bovino
+# PesoMax — Sistema de Gestão de Confinamento Bovino
 
 Sistema web para gerenciar animais em confinamento. Feito com React no frontend e Node.js no backend.
+
+O projeto se chamava Cowculadora antes, por isso o banco de dados e alguns arquivos ainda usam esse nome.
 
 ---
 
@@ -43,8 +45,8 @@ Sistema web para gerenciar animais em confinamento. Feito com React no frontend 
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/Diasx7/Cowculadora.git
-cd Cowculadora
+git clone https://github.com/Diasx7/Pesomax.git
+cd Pesomax
 ```
 
 ### 2. Configure o banco de dados
@@ -91,7 +93,7 @@ O frontend vai rodar em `http://localhost:3000` e o backend em `http://localhost
 ## Estrutura do projeto
 
 ```
-cowculadora/
+Pesomax/
 ├── controllers/       # Lógica das rotas
 ├── routes/            # Definição das rotas
 ├── models/            # Modelos do banco
